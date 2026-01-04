@@ -98,7 +98,7 @@ const Chatbot = () => {
       }
 
       // 🧠 Use OpenRouter API
-      const response = await fetch("Enter your api key", {
+      const response = await fetch("", {
         method: "POST",
         headers: {
           "Authorization": "",
@@ -415,4 +415,5 @@ const Chatbot = () => {
 };
 
 export default Chatbot;
+
 
