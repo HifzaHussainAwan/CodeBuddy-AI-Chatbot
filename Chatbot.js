@@ -101,7 +101,7 @@ const Chatbot = () => {
       const response = await fetch("Enter your api key", {
         method: "POST",
         headers: {
-          "Authorization": "Bearer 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",
+          "Authorization": "",
           "Content-Type": "application/json",
           "HTTP-Referer": "http://localhost:3000", // Update this to your actual URL if hosted
           "X-Title": "CodeBuddy"
@@ -415,3 +415,4 @@ const Chatbot = () => {
 };
 
 export default Chatbot;
+
